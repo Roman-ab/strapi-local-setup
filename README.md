@@ -1,3 +1,4 @@
+loom video -https://www.loom.com/share/f56cbd30c01141cc9f0aed1a86009ad1
 # Strapi Local Setup Assignment
 
 ## Overview
